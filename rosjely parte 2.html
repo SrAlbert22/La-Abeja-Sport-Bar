@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>La Abeja Negra Sport — Sports Bar</title>
+  <meta name="description" content="La Abeja Negra Sport — Sports Bar en 111-15 Jamaica Ave, Richmond Hill, NY 11418. Reserva al +1 (929) 759-2905." />
+  <meta property="og:title" content="La Abeja Negra Sport — Sports Bar" />
+  <meta property="og:description" content="Visítanos en 111-15 Jamaica Ave, Richmond Hill, NY 11418. Tel: +1 (929) 759-2905" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tusitio-ejemplo.com" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='black'/%3E%3Ctext x='50' y='60' text-anchor='middle' font-size='48' fill='white'%3E%F0%9F%90%9D%3C/text%3E%3C/svg%3E" />
+
+  <style>
+    :root {
+      --bg: #000;
+      --fg: #fff;
+      --accent: #FFD700; /* amarillo dorado */
+      --muted: #bfbfbf;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font: 16px/1.6 system-ui, sans-serif;
+    }
+
+    a { color: var(--fg); text-decoration: none; transition: 0.3s; }
+    a:hover { color: var(--accent); }
+
+    /* NAV BAR */
+    .nav {
+      position: sticky;
+      top: 0;
+      background: rgba(0, 0, 0, 0.9);
+      border-bottom: 2px solid var(--accent);
+      z-index: 10;
+    }
+    .nav-inner {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 24px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.2rem;
+      color: var(--accent);
+    }
+    .bee { width: 32px; height: 32px; }
+
+    .menu {
+      display: flex;
+      gap: 20px;
+    }
+    .menu a {
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 8px;
+    }
+    .menu a:hover {
+      background: var(--accent);
+      color: #000;
+    }
+
+    .btn {
+      border: 2px solid var(--accent);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: bold;
+      color: var(--accent);
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: var(--accent);
+      color: #000;
+    }
+    .btn.primary {
+      background: var(--accent);
+      color: #000;
+    }
+    .btn.primary:hover {
+      background: #fff04d;
+    }
+
+    /* HERO */
+    .hero {
+      padding: 90px 0 70px;
+      background: linear-gradient(135deg, #000 70%, #222);
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: clamp(36px, 6vw, 64px);
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    .hero p {
+      color: var(--muted);
+      max-width: 60ch;
+      margin: auto auto 26px auto;
+    }
+    .cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    /* GRID CARDS */
+    .container { max-width: 1100px; margin: auto; padding: 24px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 22px;
+    }
+    .card {
+      grid-column: span 12;
+      background: #0a0a0a;
+      border: 1px solid #151515;
+      border-radius: 18px;
+      padding: 22px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+    }
+    @media (min-width:900px){.card.half{grid-column:span 6}}
+    .card h3 { color: var(--accent); }
+
+    .muted { color: var(--muted); }
+    .list { list-style: none; padding: 0; margin: 12px 0 0; }
+    .list li { padding: 6px 0; border-bottom: 1px dashed #1a1a1a; }
+
+    iframe.map {
+      width: 100%; height: 360px; border: 0;
+      border-radius: 14px;
+      filter: grayscale(100%);
+    }
+
+    footer {
+      border-top: 2px solid var(--accent);
+      padding: 20px;
+      text-align: center;
+      color: #9a9a9a;
+    }
+  </style>
+</head>
+<body>
+  <!-- NAV -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#inicio">
+        <svg class="bee" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="var(--accent)">
+          <path d="M12 2c.8 0 1.5.5 1.8 1.2l.7 1.6 2.2.4a2 2 0 0 1 1.2 3.3l-1.5 1.6.5 2.1a2 2 0 0 1-2.6 2.3L12 13.8l-2.3.7a2 2 0 0 1-2.5-2.3l.5-2.1-1.5-1.6a2 2 0 0 1 1.2-3.3l2.2-.4.7-1.6A2 2 0 0 1 12 2z"/>
+        </svg>
+        La Abeja Negra Sport
+      </a>
+      <nav class="menu">
+        <a href="#direccion">Dirección</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#social">Instagram</a>
+      </nav>
+      <a class="btn" href="tel:+19297592905">Llamar</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <h1>La Abeja Negra Sport</h1>
+    <p>Sports Bar en el corazón de Richmond Hill. Ambiente en blanco y negro con toques dorados, buena vibra y pantallas para vivir cada juego.</p>
+    <div class="cta">
+      <a class="btn primary" href="tel:+19297592905">📞 Reservas: +1 (929) 759-2905</a>
+      <a class="btn" href="#direccion">📍 Cómo llegar</a>
+      <a class="btn" href="#social">📸 Instagram</a>
+    </div>
+  </section>
+
+  <!-- INFO GRID -->
+  <main class="container" style="padding-top:30px;padding-bottom:40px">
+    <div class="grid">
+      <!-- Dirección -->
+      <section id="direccion" class="card half">
+        <h3>Dirección</h3>
+        <p class="muted">111-15 Jamaica Ave, Richmond Hill, NY 11418</p>
+        <ul class="list">
+          <li><a href="https://www.google.com/maps?q=111-15+Jamaica+Ave,+Richmond+Hill,+NY+11418" target="_blank">Abrir en Google Maps ↗</a></li>
+        </ul>
+        <iframe class="map" loading="lazy" allowfullscreen src="https://www.google.com/maps?q=111-15%20Jamaica%20Ave%2C%20Richmond%20Hill%2C%20NY%2011418&output=embed"></iframe>
+      </section>
+
+      <!-- Contacto -->
+      <section id="contacto" class="card half">
+        <h3>Contacto</h3>
+        <ul class="list">
+          <li>Teléfono: <a href="tel:+19297592905">+1 (929) 759-2905</a></li>
+          <li>Email: <span class="muted">(agrega tu correo si lo deseas)</span></li>
+        </ul>
+        <div style="margin-top:16px;display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn primary" href="tel:+19297592905">Llamar ahora</a>
+          <a class="btn" href="sms:+19297592905">Enviar SMS</a>
+        </div>
+      </section>
+
+      <!-- Instagram -->
+      <section id="social" class="card">
+        <h3>Instagram</h3>
+        <p class="muted">Síguenos para ver eventos, promociones y la energía del bar en cada partido.</p>
+        <a class="btn" target="_blank" href="https://www.instagram.com/la_obeja_negrall_sports_bar?igsh=MTRybTRiaTEzaW1mbw==&utm_source=qr">@la_obeja_negrall_sports_bar</a>
+      </section>
+
+      <!-- Sobre nosotros -->
+      <section class="card">
+        <h3>Sobre nosotros</h3>
+        <p>Bienvenidos a <strong>La Abeja Negra Sport</strong>. Un sports bar con estilo monocromático y toques dorados donde cada juego se vive a tope.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    © <span id="y"></span> La Abeja Negra Sport — Todos los derechos reservados | <a href="#inicio">↑ Arriba</a>
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
